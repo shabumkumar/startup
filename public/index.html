@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <title>StayEase — Find your place to feel at home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">S</span><span>stay<span class="brand-light">ease</span><small>STAYS & HOME SERVICES</small></span></a>
+  <nav><a href="#explore">Explore stays</a><a href="#services">Services</a><a href="#how">How it works</a></nav>
+  <div class="top-actions"><button class="text-btn" id="myBookingsBtn">My bookings</button><button class="btn btn-dark" id="authBtn">Log in</button><button class="menu-btn" id="menuBtn">☰</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-shade"></div><div class="hero-content">
+    <div class="eyebrow"><span></span> YOUR NEXT GREAT STAY STARTS HERE</div>
+    <h1>Find a place<br>to <em>feel at home.</em></h1>
+    <p>Thoughtful stays and trusted home services, all in one place.</p>
+    <div class="hero-trust"><span>✦  Handpicked places</span><span>✦  Simple booking</span><span>✦  Local support</span></div>
+  </div>
+  <div class="search-panel" id="searchPanel">
+    <label class="search-field"><span>DESTINATION</span><input id="cityInput" placeholder="Where are you going?"></label>
+    <label class="search-field"><span>CHECK IN</span><input id="startDate" type="date"></label>
+    <label class="search-field"><span>CHECK OUT</span><input id="endDate" type="date"></label>
+    <label class="search-field category-field"><span>WHAT ARE YOU LOOKING FOR?</span><select id="categoryInput"><option>All</option><option>Hotel</option><option>Resort</option><option>Hostel</option><option>Cleaning</option></select></label>
+    <button class="btn btn-primary search-btn" id="searchBtn">Search <span>→</span></button>
+  </div>
+</section>
+<section class="intro wrap" id="explore"><div><div class="eyebrow dark-eye">DISCOVER YOUR NEXT STAY</div><h2>Spaces made for<br><em>good moments.</em></h2></div><p class="intro-copy">From a quick city break to a longer escape, discover welcoming places and dependable services picked to make every day easier.</p></section>
+<section class="wrap">
+  <div class="section-head"><div><div class="eyebrow dark-eye">EXPLORE OUR COLLECTION</div><h2>Find your kind of place</h2></div><div class="filters" id="quickFilters"><button class="chip active" data-cat="All">All stays</button><button class="chip" data-cat="Hotel">Hotels</button><button class="chip" data-cat="Resort">Resorts</button><button class="chip" data-cat="Hostel">Hostels</button><button class="chip" data-cat="Cleaning">Home cleaning</button></div></div>
+  <div class="listing-grid" id="listingGrid"><div class="loading">Finding lovely places for you…</div></div>
+  <div class="center"><button class="btn btn-outline" id="showAllBtn">Explore all places <span>→</span></button></div>
+</section>
+<section class="service-band" id="services"><div class="wrap service-inner"><div><div class="eyebrow">MORE THAN JUST A STAY</div><h2>Make room for<br><em>peace of mind.</em></h2><p>Book a fresh start at home with flexible cleaning services, scheduled around your day.</p><a class="btn btn-light" href="#explore" id="cleaningLink">Explore home services →</a></div><div class="service-photo"><div class="photo-note"><b>Coming home to clean.</b><span>Professional help, right on schedule.</span></div></div></div></section>
+<section class="wrap steps" id="how"><div class="eyebrow dark-eye">A BETTER WAY TO BOOK</div><h2>Easy from the very first click.</h2><div class="step-grid"><article><span>01</span><h3>Find your fit</h3><p>Explore stays and services by city, category and dates.</p></article><article><span>02</span><h3>Make it yours</h3><p>Choose your dates, guests and the option that suits you.</p></article><article><span>03</span><h3>Book with confidence</h3><p>Manage your reservation from your personal dashboard.</p></article></div></section>
+<section class="newsletter"><div><div class="eyebrow">A LITTLE INSPIRATION, NOW AND THEN</div><h2>Good places. Good stories.</h2><p>Stay in the loop with new places and thoughtful offers.</p></div><a class="btn btn-light" href="#explore">Discover StayEase →</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>stay<span class="brand-light">ease</span><small>STAYS & HOME SERVICES</small></span></a><span>© <span id="year"></span> StayEase. Made for better stays.</span><span>Help & support · Privacy · Terms</span></footer>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" id="modal"><button class="modal-close" id="closeModal">×</button><div id="modalContent"></div></section></div>
+<script src="/app.js"></script>
+</body></html>
